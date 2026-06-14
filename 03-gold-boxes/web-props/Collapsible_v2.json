@@ -1,36 +1,36 @@
 {
-  "meta": {
-    "name": "Collapsible",
+  "metadata": {
+    "elementName": "Collapsible",
     "source": "Radix UI",
-    "ver": "1.0.0",
-    "date": "2026-06-14",
-    "type": "web"
+    "version": "1.0.0",
+    "extractedAt": "2026-06-15",
+    "category": "web"
   },
-  "sem": {
+  "semantic": {
     "tag": "div",
-    "container": false,
-    "children": true,
-    "role": "collapsible"
+    "isContainer": true,
+    "acceptsChildren": true,
+    "role": "region"
   },
   "props": [
     {
       "name": "defaultOpen",
       "type": "boolean",
       "required": false,
-      "default": null,
+      "default": false,
       "allowedValues": null,
-      "description": "Whether initially open",
+      "description": "",
       "uiControl": "toggle",
-      "category": "content",
+      "category": "behavior",
       "constraints": null
     },
     {
       "name": "open",
       "type": "boolean",
       "required": false,
-      "default": null,
+      "default": false,
       "allowedValues": null,
-      "description": "Whether the component is open/visible",
+      "description": "",
       "uiControl": "toggle",
       "category": "behavior",
       "constraints": null
@@ -39,32 +39,21 @@
       "name": "disabled",
       "type": "boolean",
       "required": false,
-      "default": null,
+      "default": false,
       "allowedValues": null,
-      "description": "Whether the component is disabled",
+      "description": "",
       "uiControl": "toggle",
       "category": "state",
       "constraints": null
     },
     {
-      "name": "onOpenChange",
-      "type": "string",
-      "required": false,
-      "default": null,
-      "allowedValues": null,
-      "description": "OpenChange (string)",
-      "uiControl": "text_input",
-      "category": "behavior",
-      "constraints": null
-    },
-    {
       "name": "forceMount",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "Always mount in DOM",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
       "category": "behavior",
       "constraints": null
     },
@@ -72,42 +61,20 @@
       "name": "present",
       "type": "boolean",
       "required": true,
-      "default": null,
+      "default": false,
       "allowedValues": null,
-      "description": "present (boolean)",
+      "description": "",
       "uiControl": "toggle",
       "category": "behavior",
       "constraints": null
     }
   ],
-  "events": [
-    {
-      "name": "onClick",
-      "desc": "Clicked",
-      "params": [
-        "React.MouseEvent"
-      ]
-    },
-    {
-      "name": "onFocus",
-      "desc": "Focused",
-      "params": [
-        "React.FocusEvent"
-      ]
-    },
-    {
-      "name": "onBlur",
-      "desc": "Blurred",
-      "params": [
-        "React.FocusEvent"
-      ]
-    }
-  ],
-  "access": {
-    "aria": [
+  "events": [],
+  "accessibility": {
+    "ariaAttributes": [
       "aria-label",
       "aria-describedby"
     ],
-    "kb": {}
+    "keyboardNavigation": {}
   }
 }

@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "elementName": "Arrow",
+    "source": "Radix UI",
+    "version": "1.0.0",
+    "extractedAt": "2026-06-15",
+    "category": "web"
+  },
+  "semantic": {
+    "tag": "svg",
+    "isContainer": "presentation",
+    "acceptsChildren": true,
+    "role": false
+  },
+  "props": [
+    {
+      "name": "children",
+      "type": "any",
+      "required": false,
+      "default": null,
+      "allowedValues": null,
+      "description": "Content of the component",
+      "uiControl": "textInput",
+      "category": "content",
+      "constraints": null
+    },
+    {
+      "name": "asChild",
+      "type": "boolean",
+      "required": false,
+      "default": false,
+      "allowedValues": null,
+      "description": "Render as a different element",
+      "uiControl": "toggle",
+      "category": "behavior",
+      "constraints": null
+    }
+  ],
+  "events": [],
+  "accessibility": {
+    "ariaAttributes": [],
+    "keyboardNavigation": {}
+  }
+}

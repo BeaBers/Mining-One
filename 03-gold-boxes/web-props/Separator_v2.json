@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "elementName": "Separator",
+    "source": "Radix UI",
+    "version": "1.0.0",
+    "extractedAt": "2026-06-15",
+    "category": "web"
+  },
+  "semantic": {
+    "tag": "div",
+    "isContainer": false,
+    "acceptsChildren": false,
+    "role": "separator"
+  },
+  "props": [
+    {
+      "name": "orientation",
+      "type": "any",
+      "required": false,
+      "default": null,
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "textInput",
+      "category": "behavior",
+      "constraints": null
+    },
+    {
+      "name": "decorative",
+      "type": "boolean",
+      "required": false,
+      "default": false,
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "toggle",
+      "category": "behavior",
+      "constraints": null
+    }
+  ],
+  "events": [],
+  "accessibility": {
+    "ariaAttributes": [
+      "aria-label",
+      "aria-describedby"
+    ],
+    "keyboardNavigation": {}
+  }
+}

@@ -1,15 +1,15 @@
 {
-  "meta": {
-    "name": "Switch",
+  "metadata": {
+    "elementName": "Switch",
     "source": "Radix UI",
-    "ver": "1.0.0",
-    "date": "2026-06-14",
-    "type": "web"
+    "version": "1.0.0",
+    "extractedAt": "2026-06-15",
+    "category": "web"
   },
-  "sem": {
+  "semantic": {
     "tag": "button",
-    "container": false,
-    "children": true,
+    "isContainer": false,
+    "acceptsChildren": true,
     "role": "switch"
   },
   "props": [
@@ -17,9 +17,9 @@
       "name": "checked",
       "type": "boolean",
       "required": false,
-      "default": null,
+      "default": false,
       "allowedValues": null,
-      "description": "checked (boolean)",
+      "description": "",
       "uiControl": "toggle",
       "category": "state",
       "constraints": null
@@ -28,32 +28,21 @@
       "name": "defaultChecked",
       "type": "boolean",
       "required": false,
-      "default": null,
+      "default": false,
       "allowedValues": null,
-      "description": "defaultChecked (boolean)",
+      "description": "",
       "uiControl": "toggle",
-      "category": "state",
+      "category": "behavior",
       "constraints": null
     },
     {
       "name": "required",
       "type": "boolean",
       "required": false,
-      "default": null,
+      "default": false,
       "allowedValues": null,
-      "description": "Whether the field is required",
+      "description": "",
       "uiControl": "toggle",
-      "category": "behavior",
-      "constraints": null
-    },
-    {
-      "name": "onCheckedChange",
-      "type": "string",
-      "required": false,
-      "default": null,
-      "allowedValues": null,
-      "description": "CheckedChange (string)",
-      "uiControl": "text_input",
       "category": "state",
       "constraints": null
     },
@@ -61,21 +50,21 @@
       "name": "name",
       "type": "string",
       "required": false,
-      "default": null,
+      "default": "",
       "allowedValues": null,
-      "description": "name (string)",
-      "uiControl": "text_input",
-      "category": "content",
+      "description": "",
+      "uiControl": "textInput",
+      "category": "behavior",
       "constraints": null
     },
     {
       "name": "form",
       "type": "string",
       "required": false,
-      "default": null,
+      "default": "",
       "allowedValues": null,
-      "description": "form (string)",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
       "category": "behavior",
       "constraints": null
     },
@@ -83,84 +72,47 @@
       "name": "disabled",
       "type": "boolean",
       "required": false,
-      "default": null,
+      "default": false,
       "allowedValues": null,
-      "description": "Whether the component is disabled",
+      "description": "",
       "uiControl": "toggle",
       "category": "state",
       "constraints": null
     },
     {
       "name": "value",
-      "type": "array",
+      "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
-      "description": "The controlled value",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "slider",
       "category": "content",
-      "constraints": null
+      "constraints": {
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "children",
-      "type": "component",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "Content of the component",
-      "uiControl": "component_picker",
+      "description": "",
+      "uiControl": "textInput",
       "category": "content",
       "constraints": null
     }
   ],
-  "events": [
-    {
-      "name": "onValueChange",
-      "desc": "Value changes",
-      "params": [
-        "string|boolean"
-      ]
-    },
-    {
-      "name": "onPressedChange",
-      "desc": "Pressed state changes",
-      "params": [
-        "boolean"
-      ]
-    },
-    {
-      "name": "onClick",
-      "desc": "Clicked",
-      "params": [
-        "React.MouseEvent"
-      ]
-    },
-    {
-      "name": "onFocus",
-      "desc": "Focused",
-      "params": [
-        "React.FocusEvent"
-      ]
-    },
-    {
-      "name": "onBlur",
-      "desc": "Blurred",
-      "params": [
-        "React.FocusEvent"
-      ]
-    }
-  ],
-  "access": {
-    "aria": [
-      "aria-label",
-      "aria-describedby",
-      "aria-pressed",
-      "aria-checked",
-      "aria-disabled"
+  "events": [],
+  "accessibility": {
+    "ariaAttributes": [
+      "aria-checked"
     ],
-    "kb": {
-      "Space": "Toggle",
-      "Enter": "Activate"
+    "keyboardNavigation": {
+      "Enter": "Toggle"
     }
   }
 }

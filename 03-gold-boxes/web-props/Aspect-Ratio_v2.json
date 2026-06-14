@@ -1,0 +1,40 @@
+{
+  "metadata": {
+    "elementName": "AspectRatio",
+    "source": "Radix UI",
+    "version": "1.0.0",
+    "extractedAt": "2026-06-15",
+    "category": "web"
+  },
+  "semantic": {
+    "tag": "div",
+    "isContainer": true,
+    "acceptsChildren": true,
+    "role": "presentation"
+  },
+  "props": [
+    {
+      "name": "ratio",
+      "type": "number",
+      "required": false,
+      "default": 0,
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "slider",
+      "category": "behavior",
+      "constraints": {
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
+    }
+  ],
+  "events": [],
+  "accessibility": {
+    "ariaAttributes": [
+      "aria-label",
+      "aria-describedby"
+    ],
+    "keyboardNavigation": {}
+  }
+}

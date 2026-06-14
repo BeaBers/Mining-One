@@ -1,59 +1,59 @@
 {
-  "meta": {
-    "name": "Select",
+  "metadata": {
+    "elementName": "Select",
     "source": "Radix UI",
-    "ver": "1.0.0",
-    "date": "2026-06-14",
-    "type": "web"
+    "version": "1.0.0",
+    "extractedAt": "2026-06-15",
+    "category": "web"
   },
-  "sem": {
+  "semantic": {
     "tag": "div",
-    "container": false,
-    "children": true,
-    "role": "select"
+    "isContainer": true,
+    "acceptsChildren": true,
+    "role": "listbox"
   },
   "props": [
     {
       "name": "value",
       "type": "string",
       "required": true,
-      "default": null,
+      "default": "",
       "allowedValues": null,
-      "description": "The controlled value",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
       "category": "content",
       "constraints": null
     },
     {
       "name": "defaultValue",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "The initial value",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
       "category": "content",
       "constraints": null
     },
     {
       "name": "onValueChange",
-      "type": "function",
+      "type": "string",
       "required": true,
-      "default": null,
+      "default": "",
       "allowedValues": null,
-      "description": "ValueChange (function)",
-      "uiControl": "code_input",
-      "category": "content",
+      "description": "",
+      "uiControl": "textInput",
+      "category": "events",
       "constraints": null
     },
     {
       "name": "children",
-      "type": "component",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "Content of the component",
-      "uiControl": "component_picker",
+      "description": "",
+      "uiControl": "textInput",
       "category": "content",
       "constraints": null
     },
@@ -61,9 +61,9 @@
       "name": "open",
       "type": "boolean",
       "required": false,
-      "default": null,
+      "default": false,
       "allowedValues": null,
-      "description": "Whether the component is open/visible",
+      "description": "",
       "uiControl": "toggle",
       "category": "behavior",
       "constraints": null
@@ -72,32 +72,21 @@
       "name": "defaultOpen",
       "type": "boolean",
       "required": false,
-      "default": null,
+      "default": false,
       "allowedValues": null,
-      "description": "Whether initially open",
+      "description": "",
       "uiControl": "toggle",
-      "category": "content",
-      "constraints": null
-    },
-    {
-      "name": "onOpenChange",
-      "type": "string",
-      "required": false,
-      "default": null,
-      "allowedValues": null,
-      "description": "OpenChange (string)",
-      "uiControl": "text_input",
       "category": "behavior",
       "constraints": null
     },
     {
       "name": "dir",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "Text direction: ltr or rtl",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
       "category": "behavior",
       "constraints": null
     },
@@ -105,21 +94,21 @@
       "name": "name",
       "type": "string",
       "required": false,
-      "default": null,
+      "default": "",
       "allowedValues": null,
-      "description": "name (string)",
-      "uiControl": "text_input",
-      "category": "content",
+      "description": "",
+      "uiControl": "textInput",
+      "category": "behavior",
       "constraints": null
     },
     {
       "name": "autoComplete",
       "type": "string",
       "required": false,
-      "default": null,
+      "default": "",
       "allowedValues": null,
-      "description": "autoComplete (string)",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
       "category": "behavior",
       "constraints": null
     },
@@ -127,9 +116,9 @@
       "name": "disabled",
       "type": "boolean",
       "required": false,
-      "default": null,
+      "default": false,
       "allowedValues": null,
-      "description": "Whether the component is disabled",
+      "description": "",
       "uiControl": "toggle",
       "category": "state",
       "constraints": null
@@ -138,99 +127,99 @@
       "name": "required",
       "type": "boolean",
       "required": false,
-      "default": null,
+      "default": false,
       "allowedValues": null,
-      "description": "Whether the field is required",
+      "description": "",
       "uiControl": "toggle",
-      "category": "behavior",
+      "category": "state",
       "constraints": null
     },
     {
       "name": "form",
       "type": "string",
       "required": false,
-      "default": null,
+      "default": "",
       "allowedValues": null,
-      "description": "form (string)",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
       "category": "behavior",
       "constraints": null
     },
     {
       "name": "placeholder",
-      "type": "component",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "placeholder (component)",
-      "uiControl": "component_picker",
-      "category": "behavior",
+      "description": "",
+      "uiControl": "textInput",
+      "category": "content",
       "constraints": null
     },
     {
       "name": "container",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "ctainer (string)",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
       "category": "behavior",
       "constraints": null
     },
     {
       "name": "forceMount",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "Always mount in DOM",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
       "category": "behavior",
       "constraints": null
     },
     {
       "name": "fragment",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "fragment (string)",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
       "category": "behavior",
       "constraints": null
     },
     {
       "name": "onCloseAutoFocus",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "CloseAutoFocus (string)",
-      "uiControl": "text_input",
-      "category": "behavior",
+      "description": "",
+      "uiControl": "textInput",
+      "category": "events",
       "constraints": null
     },
     {
       "name": "onEscapeKeyDown",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "EscapeKeyDown (string)",
-      "uiControl": "text_input",
-      "category": "content",
+      "description": "",
+      "uiControl": "textInput",
+      "category": "events",
       "constraints": null
     },
     {
       "name": "onPointerDownOutside",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "PointerDownOutside (string)",
-      "uiControl": "text_input",
-      "category": "interaction",
+      "description": "",
+      "uiControl": "textInput",
+      "category": "events",
       "constraints": null
     },
     {
@@ -242,7 +231,7 @@
         "item-aligned",
         "popper"
       ],
-      "description": "positi (enum)",
+      "description": "",
       "uiControl": "select",
       "category": "behavior",
       "constraints": null
@@ -251,10 +240,10 @@
       "name": "nonce",
       "type": "string",
       "required": false,
-      "default": null,
+      "default": "",
       "allowedValues": null,
-      "description": "nce (string)",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
       "category": "behavior",
       "constraints": null
     },
@@ -262,21 +251,10 @@
       "name": "textValue",
       "type": "string",
       "required": false,
-      "default": null,
+      "default": "",
       "allowedValues": null,
-      "description": "textValue (string)",
-      "uiControl": "text_input",
-      "category": "content",
-      "constraints": null
-    },
-    {
-      "name": "onAutoScroll",
-      "type": "string",
-      "required": true,
-      "default": null,
-      "allowedValues": null,
-      "description": "AutoScroll (string)",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
       "category": "behavior",
       "constraints": null
     }
@@ -284,46 +262,17 @@
   "events": [
     {
       "name": "onValueChange",
-      "desc": "Value changes",
-      "params": [
-        "string|boolean"
-      ]
-    },
-    {
-      "name": "onClick",
-      "desc": "Clicked",
-      "params": [
-        "React.MouseEvent"
-      ]
-    },
-    {
-      "name": "onFocus",
-      "desc": "Focused",
-      "params": [
-        "React.FocusEvent"
-      ]
-    },
-    {
-      "name": "onBlur",
-      "desc": "Blurred",
-      "params": [
-        "React.FocusEvent"
+      "description": "",
+      "parameters": [
+        "value"
       ]
     }
   ],
-  "access": {
-    "aria": [
+  "accessibility": {
+    "ariaAttributes": [
       "aria-label",
-      "aria-describedby",
-      "aria-expanded",
-      "aria-controls",
-      "aria-activedescendant"
+      "aria-describedby"
     ],
-    "kb": {
-      "ArrowDown": "Open/Next",
-      "ArrowUp": "Previous",
-      "Enter": "Select",
-      "Escape": "Close"
-    }
+    "keyboardNavigation": {}
   }
 }

@@ -1,26 +1,26 @@
 {
-  "meta": {
-    "name": "Hover-Card",
+  "metadata": {
+    "elementName": "HoverCard",
     "source": "Radix UI",
-    "ver": "1.0.0",
-    "date": "2026-06-14",
-    "type": "web"
+    "version": "1.0.0",
+    "extractedAt": "2026-06-15",
+    "category": "web"
   },
-  "sem": {
+  "semantic": {
     "tag": "div",
-    "container": false,
-    "children": true,
-    "role": "hover-card"
+    "isContainer": true,
+    "acceptsChildren": true,
+    "role": "region"
   },
   "props": [
     {
       "name": "children",
-      "type": "component",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "Content of the component",
-      "uiControl": "component_picker",
+      "description": "",
+      "uiControl": "textInput",
       "category": "content",
       "constraints": null
     },
@@ -28,9 +28,9 @@
       "name": "open",
       "type": "boolean",
       "required": false,
-      "default": null,
+      "default": false,
       "allowedValues": null,
-      "description": "Whether the component is open/visible",
+      "description": "",
       "uiControl": "toggle",
       "category": "behavior",
       "constraints": null
@@ -39,152 +39,135 @@
       "name": "defaultOpen",
       "type": "boolean",
       "required": false,
-      "default": null,
+      "default": false,
       "allowedValues": null,
-      "description": "Whether initially open",
+      "description": "",
       "uiControl": "toggle",
-      "category": "content",
+      "category": "behavior",
       "constraints": null
     },
     {
       "name": "onOpenChange",
-      "type": "function",
+      "type": "boolean",
       "required": false,
-      "default": null,
+      "default": false,
       "allowedValues": null,
-      "description": "OpenChange (function)",
-      "uiControl": "code_input",
-      "category": "behavior",
+      "description": "",
+      "uiControl": "toggle",
+      "category": "events",
       "constraints": null
     },
     {
       "name": "openDelay",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
-      "description": "openDelay (number)",
+      "description": "",
       "uiControl": "slider",
       "category": "behavior",
       "constraints": {
-        "min": 0
+        "min": 0,
+        "max": 10000,
+        "step": 1
       }
     },
     {
       "name": "closeDelay",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
-      "description": "closeDelay (number)",
+      "description": "",
       "uiControl": "slider",
       "category": "behavior",
       "constraints": {
-        "min": 0
+        "min": 0,
+        "max": 10000,
+        "step": 1
       }
     },
     {
       "name": "container",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "ctainer (string)",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
       "category": "behavior",
       "constraints": null
     },
     {
       "name": "forceMount",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "Always mount in DOM",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
       "category": "behavior",
       "constraints": null
     },
     {
       "name": "onEscapeKeyDown",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "EscapeKeyDown (string)",
-      "uiControl": "text_input",
-      "category": "content",
+      "description": "",
+      "uiControl": "textInput",
+      "category": "events",
       "constraints": null
     },
     {
       "name": "onPointerDownOutside",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "PointerDownOutside (string)",
-      "uiControl": "text_input",
-      "category": "interaction",
+      "description": "",
+      "uiControl": "textInput",
+      "category": "events",
       "constraints": null
     },
     {
       "name": "onFocusOutside",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "FocusOutside (string)",
-      "uiControl": "text_input",
-      "category": "content",
+      "description": "",
+      "uiControl": "textInput",
+      "category": "events",
       "constraints": null
     },
     {
       "name": "onInteractOutside",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "InteractOutside (string)",
-      "uiControl": "text_input",
-      "category": "content",
+      "description": "",
+      "uiControl": "textInput",
+      "category": "events",
       "constraints": null
     }
   ],
   "events": [
     {
       "name": "onOpenChange",
-      "desc": "Open state changes",
-      "params": [
-        "boolean"
-      ]
-    },
-    {
-      "name": "onClick",
-      "desc": "Clicked",
-      "params": [
-        "React.MouseEvent"
-      ]
-    },
-    {
-      "name": "onFocus",
-      "desc": "Focused",
-      "params": [
-        "React.FocusEvent"
-      ]
-    },
-    {
-      "name": "onBlur",
-      "desc": "Blurred",
-      "params": [
-        "React.FocusEvent"
+      "description": "",
+      "parameters": [
+        "open"
       ]
     }
   ],
-  "access": {
-    "aria": [
+  "accessibility": {
+    "ariaAttributes": [
       "aria-label",
       "aria-describedby"
     ],
-    "kb": {}
+    "keyboardNavigation": {}
   }
 }

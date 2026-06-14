@@ -1,25 +1,25 @@
 {
-  "meta": {
-    "name": "Toggle",
+  "metadata": {
+    "elementName": "Toggle",
     "source": "Radix UI",
-    "ver": "1.0.0",
-    "date": "2026-06-14",
-    "type": "web"
+    "version": "1.0.0",
+    "extractedAt": "2026-06-15",
+    "category": "web"
   },
-  "sem": {
+  "semantic": {
     "tag": "button",
-    "container": false,
-    "children": true,
-    "role": "toggle"
+    "isContainer": false,
+    "acceptsChildren": true,
+    "role": "button"
   },
   "props": [
     {
       "name": "pressed",
       "type": "boolean",
       "required": false,
-      "default": null,
+      "default": false,
       "allowedValues": null,
-      "description": "pressed (boolean)",
+      "description": "",
       "uiControl": "toggle",
       "category": "state",
       "constraints": null
@@ -28,73 +28,23 @@
       "name": "defaultPressed",
       "type": "boolean",
       "required": false,
-      "default": null,
+      "default": false,
       "allowedValues": null,
-      "description": "defaultPressed (boolean)",
+      "description": "",
       "uiControl": "toggle",
-      "category": "state",
-      "constraints": null
-    },
-    {
-      "name": "onPressedChange",
-      "type": "string",
-      "required": false,
-      "default": null,
-      "allowedValues": null,
-      "description": "PressedChange (string)",
-      "uiControl": "text_input",
-      "category": "state",
+      "category": "behavior",
       "constraints": null
     }
   ],
-  "events": [
-    {
-      "name": "onValueChange",
-      "desc": "Value changes",
-      "params": [
-        "string|boolean"
-      ]
-    },
-    {
-      "name": "onPressedChange",
-      "desc": "Pressed state changes",
-      "params": [
-        "boolean"
-      ]
-    },
-    {
-      "name": "onClick",
-      "desc": "Clicked",
-      "params": [
-        "React.MouseEvent"
-      ]
-    },
-    {
-      "name": "onFocus",
-      "desc": "Focused",
-      "params": [
-        "React.FocusEvent"
-      ]
-    },
-    {
-      "name": "onBlur",
-      "desc": "Blurred",
-      "params": [
-        "React.FocusEvent"
-      ]
-    }
-  ],
-  "access": {
-    "aria": [
-      "aria-label",
-      "aria-describedby",
+  "events": [],
+  "accessibility": {
+    "ariaAttributes": [
       "aria-pressed",
-      "aria-checked",
       "aria-disabled"
     ],
-    "kb": {
-      "Space": "Toggle",
-      "Enter": "Activate"
+    "keyboardNavigation": {
+      "Enter": "Activate",
+      "Space": "Activate"
     }
   }
 }

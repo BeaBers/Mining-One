@@ -1,0 +1,98 @@
+{
+  "metadata": {
+    "elementName": "ScrollArea",
+    "source": "Radix UI",
+    "version": "1.0.0",
+    "extractedAt": "2026-06-15",
+    "category": "web"
+  },
+  "semantic": {
+    "tag": "div",
+    "isContainer": true,
+    "acceptsChildren": true,
+    "role": "region"
+  },
+  "props": [
+    {
+      "name": "type",
+      "type": "any",
+      "required": false,
+      "default": null,
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "textInput",
+      "category": "behavior",
+      "constraints": null
+    },
+    {
+      "name": "dir",
+      "type": "any",
+      "required": false,
+      "default": null,
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "textInput",
+      "category": "behavior",
+      "constraints": null
+    },
+    {
+      "name": "scrollHideDelay",
+      "type": "number",
+      "required": false,
+      "default": 0,
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "slider",
+      "category": "behavior",
+      "constraints": {
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
+    },
+    {
+      "name": "nonce",
+      "type": "string",
+      "required": false,
+      "default": "",
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "textInput",
+      "category": "behavior",
+      "constraints": null
+    },
+    {
+      "name": "forceMount",
+      "type": "any",
+      "required": false,
+      "default": null,
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "textInput",
+      "category": "behavior",
+      "constraints": null
+    },
+    {
+      "name": "orientation",
+      "type": "enum",
+      "required": false,
+      "default": null,
+      "allowedValues": [
+        "horizontal",
+        "vertical"
+      ],
+      "description": "",
+      "uiControl": "select",
+      "category": "behavior",
+      "constraints": null
+    }
+  ],
+  "events": [],
+  "accessibility": {
+    "ariaAttributes": [
+      "aria-label",
+      "aria-describedby"
+    ],
+    "keyboardNavigation": {}
+  }
+}

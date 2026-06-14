@@ -1,170 +1,83 @@
 {
-  "meta": {
-    "name": "Checkbox",
+  "metadata": {
+    "elementName": "Checkbox",
     "source": "Radix UI",
-    "ver": "1.0.0",
-    "date": "2026-06-14",
-    "type": "web"
+    "version": "1.0.0",
+    "extractedAt": "2026-06-15",
+    "category": "web"
   },
-  "sem": {
+  "semantic": {
     "tag": "button",
-    "container": false,
-    "children": true,
+    "isContainer": false,
+    "acceptsChildren": true,
     "role": "checkbox"
   },
   "props": [
     {
-      "name": "checked",
-      "type": "string",
+      "name": "children",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "checked (string)",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
+      "category": "content",
+      "constraints": null
+    },
+    {
+      "name": "checked",
+      "type": "any",
+      "required": false,
+      "default": null,
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "textInput",
       "category": "state",
       "constraints": null
     },
     {
       "name": "defaultChecked",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "defaultChecked (string)",
-      "uiControl": "text_input",
-      "category": "state",
+      "description": "",
+      "uiControl": "textInput",
+      "category": "behavior",
       "constraints": null
     },
     {
       "name": "required",
       "type": "boolean",
       "required": false,
-      "default": null,
+      "default": false,
       "allowedValues": null,
-      "description": "Whether the field is required",
-      "uiControl": "toggle",
-      "category": "behavior",
-      "constraints": null
-    },
-    {
-      "name": "onCheckedChange",
-      "type": "string",
-      "required": false,
-      "default": null,
-      "allowedValues": null,
-      "description": "CheckedChange (string)",
-      "uiControl": "text_input",
-      "category": "state",
-      "constraints": null
-    },
-    {
-      "name": "name",
-      "type": "string",
-      "required": false,
-      "default": null,
-      "allowedValues": null,
-      "description": "name (string)",
-      "uiControl": "text_input",
-      "category": "content",
-      "constraints": null
-    },
-    {
-      "name": "form",
-      "type": "string",
-      "required": false,
-      "default": null,
-      "allowedValues": null,
-      "description": "form (string)",
-      "uiControl": "text_input",
-      "category": "behavior",
-      "constraints": null
-    },
-    {
-      "name": "disabled",
-      "type": "boolean",
-      "required": false,
-      "default": null,
-      "allowedValues": null,
-      "description": "Whether the component is disabled",
+      "description": "",
       "uiControl": "toggle",
       "category": "state",
-      "constraints": null
-    },
-    {
-      "name": "value",
-      "type": "array",
-      "required": false,
-      "default": null,
-      "allowedValues": null,
-      "description": "The controlled value",
-      "uiControl": "text_input",
-      "category": "content",
-      "constraints": null
-    },
-    {
-      "name": "children",
-      "type": "component",
-      "required": false,
-      "default": null,
-      "allowedValues": null,
-      "description": "Content of the component",
-      "uiControl": "component_picker",
-      "category": "content",
       "constraints": null
     },
     {
       "name": "forceMount",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "Always mount in DOM",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
       "category": "behavior",
       "constraints": null
     }
   ],
-  "events": [
-    {
-      "name": "onValueChange",
-      "desc": "Value changes",
-      "params": [
-        "string|boolean"
-      ]
-    },
-    {
-      "name": "onClick",
-      "desc": "Clicked",
-      "params": [
-        "React.MouseEvent"
-      ]
-    },
-    {
-      "name": "onFocus",
-      "desc": "Focused",
-      "params": [
-        "React.FocusEvent"
-      ]
-    },
-    {
-      "name": "onBlur",
-      "desc": "Blurred",
-      "params": [
-        "React.FocusEvent"
-      ]
-    }
-  ],
-  "access": {
-    "aria": [
-      "aria-label",
-      "aria-describedby",
-      "aria-pressed",
+  "events": [],
+  "accessibility": {
+    "ariaAttributes": [
       "aria-checked",
+      "aria-required",
       "aria-disabled"
     ],
-    "kb": {
-      "Space": "Toggle",
-      "Enter": "Activate"
+    "keyboardNavigation": {
+      "Space": "Toggle"
     }
   }
 }

@@ -1,0 +1,239 @@
+{
+  "metadata": {
+    "elementName": "NavigationMenu",
+    "source": "Radix UI",
+    "version": "1.0.0",
+    "extractedAt": "2026-06-15",
+    "category": "web"
+  },
+  "semantic": {
+    "tag": "nav",
+    "isContainer": true,
+    "acceptsChildren": true,
+    "role": "navigation"
+  },
+  "props": [
+    {
+      "name": "value",
+      "type": "string",
+      "required": false,
+      "default": "",
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "textInput",
+      "category": "content",
+      "constraints": null
+    },
+    {
+      "name": "defaultValue",
+      "type": "string",
+      "required": false,
+      "default": "",
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "textInput",
+      "category": "content",
+      "constraints": null
+    },
+    {
+      "name": "onValueChange",
+      "type": "string",
+      "required": false,
+      "default": "",
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "textInput",
+      "category": "events",
+      "constraints": null
+    },
+    {
+      "name": "dir",
+      "type": "any",
+      "required": false,
+      "default": null,
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "textInput",
+      "category": "behavior",
+      "constraints": null
+    },
+    {
+      "name": "orientation",
+      "type": "any",
+      "required": false,
+      "default": null,
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "textInput",
+      "category": "behavior",
+      "constraints": null
+    },
+    {
+      "name": "delayDuration",
+      "type": "number",
+      "required": false,
+      "default": 0,
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "slider",
+      "category": "behavior",
+      "constraints": {
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
+    },
+    {
+      "name": "skipDelayDuration",
+      "type": "number",
+      "required": false,
+      "default": 0,
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "slider",
+      "category": "behavior",
+      "constraints": {
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
+    },
+    {
+      "name": "isRootMenu",
+      "type": "boolean",
+      "required": true,
+      "default": false,
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "toggle",
+      "category": "behavior",
+      "constraints": null
+    },
+    {
+      "name": "scope",
+      "type": "any",
+      "required": true,
+      "default": null,
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "textInput",
+      "category": "behavior",
+      "constraints": null
+    },
+    {
+      "name": "children",
+      "type": "any",
+      "required": true,
+      "default": null,
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "textInput",
+      "category": "content",
+      "constraints": null
+    },
+    {
+      "name": "rootNavigationMenu",
+      "type": "enum",
+      "required": true,
+      "default": null,
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "select",
+      "category": "behavior",
+      "constraints": null
+    },
+    {
+      "name": "active",
+      "type": "boolean",
+      "required": false,
+      "default": false,
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "toggle",
+      "category": "behavior",
+      "constraints": null
+    },
+    {
+      "name": "onSelect",
+      "type": "any",
+      "required": false,
+      "default": null,
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "textInput",
+      "category": "events",
+      "constraints": null
+    },
+    {
+      "name": "forceMount",
+      "type": "any",
+      "required": false,
+      "default": null,
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "textInput",
+      "category": "behavior",
+      "constraints": null
+    },
+    {
+      "name": "triggerRef",
+      "type": "enum",
+      "required": true,
+      "default": null,
+      "allowedValues": [
+        "null>"
+      ],
+      "description": "",
+      "uiControl": "select",
+      "category": "behavior",
+      "constraints": null
+    },
+    {
+      "name": "focusProxyRef",
+      "type": "enum",
+      "required": true,
+      "default": null,
+      "allowedValues": [
+        "null>"
+      ],
+      "description": "",
+      "uiControl": "select",
+      "category": "behavior",
+      "constraints": null
+    },
+    {
+      "name": "wasEscapeCloseRef",
+      "type": "boolean",
+      "required": true,
+      "default": false,
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "toggle",
+      "category": "behavior",
+      "constraints": null
+    }
+  ],
+  "events": [
+    {
+      "name": "onValueChange",
+      "description": "",
+      "parameters": [
+        "value"
+      ]
+    },
+    {
+      "name": "onSelect",
+      "description": "",
+      "parameters": [
+        "event"
+      ]
+    }
+  ],
+  "accessibility": {
+    "ariaAttributes": [
+      "aria-label",
+      "aria-describedby"
+    ],
+    "keyboardNavigation": {}
+  }
+}

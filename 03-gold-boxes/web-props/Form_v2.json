@@ -1,0 +1,69 @@
+{
+  "metadata": {
+    "elementName": "Form",
+    "source": "Radix UI",
+    "version": "1.0.0",
+    "extractedAt": "2026-06-15",
+    "category": "web"
+  },
+  "semantic": {
+    "tag": "form",
+    "isContainer": true,
+    "acceptsChildren": true,
+    "role": "form"
+  },
+  "props": [
+    {
+      "name": "name",
+      "type": "string",
+      "required": true,
+      "default": "",
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "textInput",
+      "category": "behavior",
+      "constraints": null
+    },
+    {
+      "name": "serverInvalid",
+      "type": "boolean",
+      "required": false,
+      "default": false,
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "toggle",
+      "category": "behavior",
+      "constraints": null
+    },
+    {
+      "name": "match",
+      "type": "enum",
+      "required": false,
+      "default": null,
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "select",
+      "category": "behavior",
+      "constraints": null
+    },
+    {
+      "name": "forceMatch",
+      "type": "boolean",
+      "required": false,
+      "default": false,
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "toggle",
+      "category": "behavior",
+      "constraints": null
+    }
+  ],
+  "events": [],
+  "accessibility": {
+    "ariaAttributes": [
+      "aria-label",
+      "aria-describedby"
+    ],
+    "keyboardNavigation": {}
+  }
+}

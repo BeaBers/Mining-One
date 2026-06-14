@@ -1,89 +1,55 @@
 {
-  "meta": {
-    "name": "Progress",
+  "metadata": {
+    "elementName": "Progress",
     "source": "Radix UI",
-    "ver": "1.0.0",
-    "date": "2026-06-14",
-    "type": "web"
+    "version": "1.0.0",
+    "extractedAt": "2026-06-15",
+    "category": "web"
   },
-  "sem": {
+  "semantic": {
     "tag": "div",
-    "container": false,
-    "children": true,
-    "role": "progress"
+    "isContainer": false,
+    "acceptsChildren": false,
+    "role": "progressbar"
   },
   "props": [
     {
       "name": "value",
-      "type": "string",
+      "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
-      "description": "The controlled value",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "slider",
       "category": "content",
-      "constraints": null
+      "constraints": {
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "max",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
-      "description": "max (number)",
+      "description": "",
       "uiControl": "slider",
-      "category": "dimension",
+      "category": "behavior",
       "constraints": {
-        "min": 0
+        "min": 0,
+        "max": 10000,
+        "step": 1
       }
-    },
-    {
-      "name": "getValueLabel",
-      "type": "string",
-      "required": false,
-      "default": null,
-      "allowedValues": null,
-      "description": "getValueLabel (string)",
-      "uiControl": "text_input",
-      "category": "content",
-      "constraints": null
     }
   ],
-  "events": [
-    {
-      "name": "onValueChange",
-      "desc": "Progress value changes",
-      "params": [
-        "number"
-      ]
-    },
-    {
-      "name": "onClick",
-      "desc": "Clicked",
-      "params": [
-        "React.MouseEvent"
-      ]
-    },
-    {
-      "name": "onFocus",
-      "desc": "Focused",
-      "params": [
-        "React.FocusEvent"
-      ]
-    },
-    {
-      "name": "onBlur",
-      "desc": "Blurred",
-      "params": [
-        "React.FocusEvent"
-      ]
-    }
-  ],
-  "access": {
-    "aria": [
+  "events": [],
+  "accessibility": {
+    "ariaAttributes": [
       "aria-label",
       "aria-describedby"
     ],
-    "kb": {}
+    "keyboardNavigation": {}
   }
 }

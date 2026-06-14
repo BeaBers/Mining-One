@@ -1,58 +1,50 @@
 {
-  "meta": {
-    "name": "Alert-Dialog",
+  "metadata": {
+    "elementName": "Alert-Dialog",
     "source": "Radix UI",
-    "ver": "1.0.0",
-    "date": "2026-06-14",
-    "type": "web"
+    "version": "1.0.0",
+    "extractedAt": "2026-06-15",
+    "category": "web"
   },
-  "sem": {
+  "semantic": {
     "tag": "div",
-    "container": false,
-    "children": true,
-    "role": "alert-dialog"
+    "isContainer": "alertdialog",
+    "acceptsChildren": true,
+    "role": true
   },
-  "props": [],
-  "events": [
+  "props": [
     {
-      "name": "onOpenChange",
-      "desc": "Open state changes",
-      "params": [
-        "boolean"
-      ]
+      "name": "children",
+      "type": "any",
+      "required": false,
+      "default": null,
+      "allowedValues": null,
+      "description": "Content of the component",
+      "uiControl": "textInput",
+      "category": "content",
+      "constraints": null
     },
     {
-      "name": "onClick",
-      "desc": "Clicked",
-      "params": [
-        "React.MouseEvent"
-      ]
-    },
-    {
-      "name": "onFocus",
-      "desc": "Focused",
-      "params": [
-        "React.FocusEvent"
-      ]
-    },
-    {
-      "name": "onBlur",
-      "desc": "Blurred",
-      "params": [
-        "React.FocusEvent"
-      ]
+      "name": "asChild",
+      "type": "boolean",
+      "required": false,
+      "default": false,
+      "allowedValues": null,
+      "description": "Render as a different element",
+      "uiControl": "toggle",
+      "category": "behavior",
+      "constraints": null
     }
   ],
-  "access": {
-    "aria": [
-      "aria-label",
+  "events": [],
+  "accessibility": {
+    "ariaAttributes": [
+      "aria-labelledby",
       "aria-describedby",
-      "aria-modal",
-      "aria-hidden"
+      "aria-modal"
     ],
-    "kb": {
-      "Escape": "Close",
-      "Tab": "Cycle focus"
+    "keyboardNavigation": {
+      "Escape": "Close"
     }
   }
 }

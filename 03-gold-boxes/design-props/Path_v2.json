@@ -1,103 +1,99 @@
 {
-  "meta": {
-    "name": "Path",
+  "metadata": {
+    "shapeName": "Path",
     "source": "Konva.js",
-    "ver": "10.3.0",
-    "date": "2026-06-14",
-    "type": "design"
+    "version": "10.3.0",
+    "extractedAt": "2026-06-15",
+    "category": "design"
   },
   "props": [
     {
       "name": "x",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
-      "description": "x (number)",
+      "description": "X position",
       "uiControl": "slider",
       "category": "dimension",
+      "cssEquivalent": "left",
       "constraints": {
-        "min": 0
-      },
-      "css": "left",
-      "cat": "dimension",
-      "cssEquivalent": "left"
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "y",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
-      "description": "y (number)",
+      "description": "Y position",
       "uiControl": "slider",
       "category": "dimension",
+      "cssEquivalent": "top",
       "constraints": {
-        "min": 0
-      },
-      "css": "top",
-      "cat": "dimension",
-      "cssEquivalent": "top"
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "width",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
-      "description": "width (number)",
+      "description": "Width",
       "uiControl": "slider",
       "category": "dimension",
+      "cssEquivalent": "width",
       "constraints": {
-        "min": 0
-      },
-      "css": "width",
-      "cat": "dimension",
-      "cssEquivalent": "width"
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "height",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
-      "description": "height (number)",
+      "description": "Height",
       "uiControl": "slider",
       "category": "dimension",
+      "cssEquivalent": "height",
       "constraints": {
-        "min": 0
-      },
-      "css": "height",
-      "cat": "dimension",
-      "cssEquivalent": "height"
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "visible",
       "type": "boolean",
       "required": false,
-      "default": true,
+      "default": false,
       "allowedValues": null,
-      "description": "visible (boolean)",
+      "description": "Visibility",
       "uiControl": "toggle",
-      "category": "visual",
-      "constraints": null,
-      "css": "visibility",
-      "cat": "visual",
-      "cssEquivalent": "visibility"
+      "category": "state",
+      "cssEquivalent": "visibility",
+      "constraints": null
     },
     {
       "name": "listening",
       "type": "boolean",
       "required": false,
-      "default": true,
+      "default": false,
       "allowedValues": null,
-      "description": "listening (boolean)",
+      "description": "Listening to events",
       "uiControl": "toggle",
-      "category": "interaction",
-      "constraints": null,
-      "css": null,
-      "cat": "interaction",
-      "cssEquivalent": ""
+      "category": "state",
+      "cssEquivalent": "",
+      "constraints": null
     },
     {
       "name": "id",
@@ -105,13 +101,11 @@
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "id (string)",
-      "uiControl": "text_input",
-      "category": "content",
-      "constraints": null,
-      "css": null,
-      "cat": "content",
-      "cssEquivalent": "id (HTML attribute)"
+      "description": "ID",
+      "uiControl": "textInput",
+      "category": "state",
+      "cssEquivalent": "",
+      "constraints": null
     },
     {
       "name": "name",
@@ -119,107 +113,103 @@
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "name (string)",
-      "uiControl": "text_input",
-      "category": "content",
-      "constraints": null,
-      "css": null,
-      "cat": "content",
-      "cssEquivalent": ""
+      "description": "Name",
+      "uiControl": "textInput",
+      "category": "state",
+      "cssEquivalent": "",
+      "constraints": null
     },
     {
       "name": "opacity",
       "type": "number",
       "required": false,
-      "default": 1,
+      "default": 0,
       "allowedValues": null,
-      "description": "opacity (number)",
+      "description": "Opacity",
       "uiControl": "slider",
-      "category": "visual",
+      "category": "state",
+      "cssEquivalent": "opacity",
       "constraints": {
-        "min": 0
-      },
-      "css": "opacity",
-      "cat": "visual",
-      "cssEquivalent": "opacity"
+        "min": 0,
+        "max": 1,
+        "step": 0.01
+      }
     },
     {
       "name": "scale",
-      "type": "string",
+      "type": "object",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "scale (string)",
-      "uiControl": "text_input",
-      "category": "transform",
-      "constraints": null,
-      "css": null,
-      "cat": "transform",
-      "cssEquivalent": "transform: scale(N)"
+      "description": "scale (object)",
+      "uiControl": "textInput",
+      "category": "visual",
+      "cssEquivalent": "",
+      "constraints": null
     },
     {
       "name": "scaleX",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
       "description": "scaleX (number)",
       "uiControl": "slider",
-      "category": "transform",
+      "category": "dimension",
+      "cssEquivalent": "",
       "constraints": {
-        "min": 0
-      },
-      "css": "scaleX",
-      "cat": "transform",
-      "cssEquivalent": "transform: scaleX(N)"
+        "min": -10,
+        "max": 10,
+        "step": 0.01
+      }
     },
     {
       "name": "skewX",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
       "description": "skewX (number)",
       "uiControl": "slider",
-      "category": "transform",
+      "category": "dimension",
+      "cssEquivalent": "",
       "constraints": {
-        "min": 0
-      },
-      "css": "skewX",
-      "cat": "transform",
-      "cssEquivalent": "transform: skewX(Ndeg)"
+        "min": -10,
+        "max": 10,
+        "step": 0.01
+      }
     },
     {
       "name": "skewY",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
       "description": "skewY (number)",
       "uiControl": "slider",
-      "category": "transform",
+      "category": "dimension",
+      "cssEquivalent": "",
       "constraints": {
-        "min": 0
-      },
-      "css": "skewY",
-      "cat": "transform",
-      "cssEquivalent": "transform: skewY(Ndeg)"
+        "min": -10,
+        "max": 10,
+        "step": 0.01
+      }
     },
     {
       "name": "scaleY",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
       "description": "scaleY (number)",
       "uiControl": "slider",
-      "category": "transform",
+      "category": "dimension",
+      "cssEquivalent": "",
       "constraints": {
-        "min": 0
-      },
-      "css": "scaleY",
-      "cat": "transform",
-      "cssEquivalent": "transform: scaleY(N)"
+        "min": -10,
+        "max": 10,
+        "step": 0.01
+      }
     },
     {
       "name": "rotation",
@@ -227,77 +217,75 @@
       "required": false,
       "default": 0,
       "allowedValues": null,
-      "description": "rotation (number)",
+      "description": "Rotation angle",
       "uiControl": "slider",
-      "category": "transform",
+      "category": "dimension",
+      "cssEquivalent": "transform:rotate",
       "constraints": {
-        "min": 0
-      },
-      "css": "rotate",
-      "cat": "transform",
-      "cssEquivalent": "transform:rotate()"
+        "min": -360,
+        "max": 360,
+        "step": 1
+      }
     },
     {
       "name": "rotationDeg",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
       "description": "rotationDeg (number)",
       "uiControl": "slider",
-      "category": "transform",
+      "category": "dimension",
+      "cssEquivalent": "",
       "constraints": {
-        "min": 0
-      },
-      "css": null,
-      "cat": "transform",
-      "cssEquivalent": "transform: rotate(Ndeg)"
+        "min": -360,
+        "max": 360,
+        "step": 1
+      }
     },
     {
       "name": "offset",
-      "type": "string",
+      "type": "object",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "offset (string)",
-      "uiControl": "text_input",
-      "category": "dimension",
-      "constraints": null,
-      "css": null,
-      "cat": "dimension",
-      "cssEquivalent": "transform-origin"
+      "description": "Offset",
+      "uiControl": "textInput",
+      "category": "visual",
+      "cssEquivalent": "",
+      "constraints": null
     },
     {
       "name": "offsetX",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
       "description": "offsetX (number)",
       "uiControl": "slider",
       "category": "dimension",
+      "cssEquivalent": "",
       "constraints": {
-        "min": 0
-      },
-      "css": null,
-      "cat": "dimension",
-      "cssEquivalent": "transform-origin (X)"
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "offsetY",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
       "description": "offsetY (number)",
       "uiControl": "slider",
       "category": "dimension",
+      "cssEquivalent": "",
       "constraints": {
-        "min": 0
-      },
-      "css": null,
-      "cat": "dimension",
-      "cssEquivalent": "transform-origin (Y)"
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "draggable",
@@ -305,85 +293,75 @@
       "required": false,
       "default": false,
       "allowedValues": null,
-      "description": "draggable (boolean)",
+      "description": "Draggable",
       "uiControl": "toggle",
-      "category": "interaction",
-      "constraints": null,
-      "css": null,
-      "cat": "interaction",
-      "cssEquivalent": ""
+      "category": "behavior",
+      "cssEquivalent": "",
+      "constraints": null
     },
     {
       "name": "dragDistance",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
       "description": "dragDistance (number)",
       "uiControl": "slider",
-      "category": "interaction",
+      "category": "behavior",
+      "cssEquivalent": "",
       "constraints": {
-        "min": 0
-      },
-      "css": null,
-      "cat": "interaction",
-      "cssEquivalent": ""
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "dragBoundFunc",
-      "type": "function",
+      "type": "object",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "dragBoundFunc (function)",
-      "uiControl": "code_input",
-      "category": "interaction",
-      "constraints": null,
-      "css": null,
-      "cat": "interaction",
-      "cssEquivalent": ""
+      "description": "dragBoundFunc (object)",
+      "uiControl": "textInput",
+      "category": "behavior",
+      "cssEquivalent": "",
+      "constraints": null
     },
     {
       "name": "preventDefault",
       "type": "boolean",
       "required": false,
-      "default": null,
+      "default": false,
       "allowedValues": null,
       "description": "preventDefault (boolean)",
       "uiControl": "toggle",
-      "category": "interaction",
-      "constraints": null,
-      "css": null,
-      "cat": "interaction",
-      "cssEquivalent": ""
+      "category": "behavior",
+      "cssEquivalent": "",
+      "constraints": null
     },
     {
       "name": "globalCompositeOperation",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "globalCompositeOperation (string)",
-      "uiControl": "text_input",
-      "category": "behavior",
-      "constraints": null,
-      "css": null,
-      "cat": "behavior",
-      "cssEquivalent": "mix-blend-mode"
+      "description": "globalCompositeOperation (any)",
+      "uiControl": "textInput",
+      "category": "visual",
+      "cssEquivalent": "",
+      "constraints": null
     },
     {
       "name": "filters",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "filters (string)",
-      "uiControl": "text_input",
+      "description": "Filters",
+      "uiControl": "textInput",
       "category": "visual",
-      "constraints": null,
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": "filter (CSS filter functions)"
+      "cssEquivalent": "",
+      "constraints": null
     },
     {
       "name": "fill",
@@ -391,167 +369,159 @@
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "fill (string)",
-      "uiControl": "text_input",
+      "description": "Fill color",
+      "uiControl": "colorPicker",
       "category": "visual",
-      "constraints": null,
-      "css": "background-color",
-      "cat": "visual",
-      "cssEquivalent": "background-color"
+      "cssEquivalent": "background-color",
+      "constraints": null
     },
     {
       "name": "fillPatternImage",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "fillPatternImage (string)",
-      "uiControl": "text_input",
+      "description": "fillPatternImage (any)",
+      "uiControl": "textInput",
       "category": "visual",
-      "constraints": null,
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": "background-image (pattern)"
+      "cssEquivalent": "",
+      "constraints": null
     },
     {
       "name": "fillPatternX",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
       "description": "fillPatternX (number)",
       "uiControl": "slider",
       "category": "visual",
+      "cssEquivalent": "",
       "constraints": {
-        "min": 0
-      },
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": "background-position-x"
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "fillPatternY",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
       "description": "fillPatternY (number)",
       "uiControl": "slider",
       "category": "visual",
+      "cssEquivalent": "",
       "constraints": {
-        "min": 0
-      },
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": "background-position-y"
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "fillPatternOffset",
-      "type": "string",
+      "type": "object",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "fillPatternOffset (string)",
-      "uiControl": "text_input",
+      "description": "fillPatternOffset (object)",
+      "uiControl": "textInput",
       "category": "visual",
-      "constraints": null,
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": "background-position (pattern offset)"
+      "cssEquivalent": "",
+      "constraints": null
     },
     {
       "name": "fillPatternOffsetX",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
       "description": "fillPatternOffsetX (number)",
       "uiControl": "slider",
       "category": "visual",
+      "cssEquivalent": "",
       "constraints": {
-        "min": 0
-      },
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": "background-position (pattern offset X)"
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "fillPatternOffsetY",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
       "description": "fillPatternOffsetY (number)",
       "uiControl": "slider",
       "category": "visual",
+      "cssEquivalent": "",
       "constraints": {
-        "min": 0
-      },
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": "background-position (pattern offset Y)"
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "fillPatternScale",
-      "type": "string",
+      "type": "object",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "fillPatternScale (string)",
-      "uiControl": "text_input",
+      "description": "fillPatternScale (object)",
+      "uiControl": "textInput",
       "category": "visual",
-      "constraints": null,
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": "background-size (pattern scale)"
+      "cssEquivalent": "",
+      "constraints": null
     },
     {
       "name": "fillPatternScaleX",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
       "description": "fillPatternScaleX (number)",
       "uiControl": "slider",
       "category": "visual",
+      "cssEquivalent": "",
       "constraints": {
-        "min": 0
-      },
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": "background-size (pattern width)"
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "fillPatternScaleY",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
       "description": "fillPatternScaleY (number)",
       "uiControl": "slider",
       "category": "visual",
+      "cssEquivalent": "",
       "constraints": {
-        "min": 0
-      },
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": "background-size (pattern height)"
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "fillPatternRotation",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
       "description": "fillPatternRotation (number)",
       "uiControl": "slider",
       "category": "visual",
+      "cssEquivalent": "",
       "constraints": {
-        "min": 0
-      },
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": "background (pattern rotation)"
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "fillPatternRepeat",
@@ -560,270 +530,262 @@
       "default": null,
       "allowedValues": null,
       "description": "fillPatternRepeat (string)",
-      "uiControl": "text_input",
+      "uiControl": "colorPicker",
       "category": "visual",
-      "constraints": null,
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": "background-repeat"
+      "cssEquivalent": "",
+      "constraints": null
     },
     {
       "name": "fillLinearGradientStartPoint",
-      "type": "string",
+      "type": "object",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "fillLinearGradientStartPoint (string)",
-      "uiControl": "text_input",
-      "category": "visual",
-      "constraints": null,
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": "background: linear-gradient (start point)"
+      "description": "fillLinearGradientStartPoint (object)",
+      "uiControl": "textInput",
+      "category": "gradient",
+      "cssEquivalent": "",
+      "constraints": null
     },
     {
       "name": "fillLinearGradientStartPointX",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
       "description": "fillLinearGradientStartPointX (number)",
       "uiControl": "slider",
-      "category": "visual",
+      "category": "gradient",
+      "cssEquivalent": "",
       "constraints": {
-        "min": 0
-      },
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": "background: linear-gradient (start X)"
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "fillLinearGradientStartPointY",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
       "description": "fillLinearGradientStartPointY (number)",
       "uiControl": "slider",
-      "category": "visual",
+      "category": "gradient",
+      "cssEquivalent": "",
       "constraints": {
-        "min": 0
-      },
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": "background: linear-gradient (start Y)"
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "fillLinearGradientEndPoint",
-      "type": "string",
+      "type": "object",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "fillLinearGradientEndPoint (string)",
-      "uiControl": "text_input",
-      "category": "visual",
-      "constraints": null,
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": "background: linear-gradient (end point)"
+      "description": "fillLinearGradientEndPoint (object)",
+      "uiControl": "textInput",
+      "category": "gradient",
+      "cssEquivalent": "",
+      "constraints": null
     },
     {
       "name": "fillLinearGradientEndPointX",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
       "description": "fillLinearGradientEndPointX (number)",
       "uiControl": "slider",
-      "category": "visual",
+      "category": "gradient",
+      "cssEquivalent": "",
       "constraints": {
-        "min": 0
-      },
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": "background: linear-gradient (end X)"
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "fillLinearGradientEndPointY",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
       "description": "fillLinearGradientEndPointY (number)",
       "uiControl": "slider",
-      "category": "visual",
+      "category": "gradient",
+      "cssEquivalent": "",
       "constraints": {
-        "min": 0
-      },
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": "background: linear-gradient (end Y)"
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "fillLinearGradientColorStops",
-      "type": "array",
+      "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
-      "description": "fillLinearGradientColorStops (array)",
-      "uiControl": "text_input",
-      "category": "visual",
-      "constraints": null,
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": "background: linear-gradient (color stops)"
+      "description": "fillLinearGradientColorStops (number)",
+      "uiControl": "slider",
+      "category": "gradient",
+      "cssEquivalent": "",
+      "constraints": {
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "fillRadialGradientStartPoint",
-      "type": "string",
+      "type": "object",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "fillRadialGradientStartPoint (string)",
-      "uiControl": "text_input",
-      "category": "visual",
-      "constraints": null,
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": "background: radial-gradient (start point)"
+      "description": "fillRadialGradientStartPoint (object)",
+      "uiControl": "textInput",
+      "category": "gradient",
+      "cssEquivalent": "",
+      "constraints": null
     },
     {
       "name": "fillRadialGradientStartPointX",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
       "description": "fillRadialGradientStartPointX (number)",
       "uiControl": "slider",
-      "category": "visual",
+      "category": "gradient",
+      "cssEquivalent": "",
       "constraints": {
-        "min": 0
-      },
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": "background: radial-gradient (start X)"
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "fillRadialGradientStartPointY",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
       "description": "fillRadialGradientStartPointY (number)",
       "uiControl": "slider",
-      "category": "visual",
+      "category": "gradient",
+      "cssEquivalent": "",
       "constraints": {
-        "min": 0
-      },
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": "background: radial-gradient (start Y)"
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "fillRadialGradientEndPoint",
-      "type": "string",
+      "type": "object",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "fillRadialGradientEndPoint (string)",
-      "uiControl": "text_input",
-      "category": "visual",
-      "constraints": null,
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": "background: radial-gradient (end point)"
+      "description": "fillRadialGradientEndPoint (object)",
+      "uiControl": "textInput",
+      "category": "gradient",
+      "cssEquivalent": "",
+      "constraints": null
     },
     {
       "name": "fillRadialGradientEndPointX",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
       "description": "fillRadialGradientEndPointX (number)",
       "uiControl": "slider",
-      "category": "visual",
+      "category": "gradient",
+      "cssEquivalent": "",
       "constraints": {
-        "min": 0
-      },
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": "background: radial-gradient (end X)"
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "fillRadialGradientEndPointY",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
       "description": "fillRadialGradientEndPointY (number)",
       "uiControl": "slider",
-      "category": "visual",
+      "category": "gradient",
+      "cssEquivalent": "",
       "constraints": {
-        "min": 0
-      },
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": "background: radial-gradient (end Y)"
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "fillRadialGradientStartRadius",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
       "description": "fillRadialGradientStartRadius (number)",
       "uiControl": "slider",
-      "category": "visual",
+      "category": "gradient",
+      "cssEquivalent": "",
       "constraints": {
-        "min": 0
-      },
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": "background: radial-gradient (start radius)"
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "fillRadialGradientEndRadius",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
       "description": "fillRadialGradientEndRadius (number)",
       "uiControl": "slider",
-      "category": "visual",
+      "category": "gradient",
+      "cssEquivalent": "",
       "constraints": {
-        "min": 0
-      },
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": "background: radial-gradient (end radius)"
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "fillRadialGradientColorStops",
-      "type": "array",
+      "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
-      "description": "fillRadialGradientColorStops (array)",
-      "uiControl": "text_input",
-      "category": "visual",
-      "constraints": null,
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": "background: radial-gradient (color stops)"
+      "description": "fillRadialGradientColorStops (number)",
+      "uiControl": "slider",
+      "category": "gradient",
+      "cssEquivalent": "",
+      "constraints": {
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "fillEnabled",
       "type": "boolean",
       "required": false,
-      "default": null,
+      "default": false,
       "allowedValues": null,
       "description": "fillEnabled (boolean)",
       "uiControl": "toggle",
       "category": "visual",
-      "constraints": null,
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": ""
+      "cssEquivalent": "",
+      "constraints": null
     },
     {
       "name": "fillPriority",
@@ -832,26 +794,22 @@
       "default": null,
       "allowedValues": null,
       "description": "fillPriority (string)",
-      "uiControl": "text_input",
+      "uiControl": "colorPicker",
       "category": "visual",
-      "constraints": null,
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": "background (priority: color/gradient/pattern)"
+      "cssEquivalent": "",
+      "constraints": null
     },
     {
       "name": "fillRule",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "fillRule (string)",
-      "uiControl": "text_input",
+      "description": "fillRule (any)",
+      "uiControl": "textInput",
       "category": "visual",
-      "constraints": null,
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": "clip-rule"
+      "cssEquivalent": "",
+      "constraints": null
     },
     {
       "name": "stroke",
@@ -859,171 +817,155 @@
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "stroke (string)",
-      "uiControl": "text_input",
+      "description": "Stroke color",
+      "uiControl": "colorPicker",
       "category": "visual",
-      "constraints": null,
-      "css": "border-color",
-      "cat": "visual",
-      "cssEquivalent": "border-color"
+      "cssEquivalent": "border-color",
+      "constraints": null
     },
     {
       "name": "strokeWidth",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
       "description": "strokeWidth (number)",
       "uiControl": "slider",
       "category": "visual",
+      "cssEquivalent": "border-width",
       "constraints": {
-        "min": 0
-      },
-      "css": "border-width",
-      "cat": "visual",
-      "cssEquivalent": "border-width"
+        "min": 0,
+        "max": 100,
+        "step": 1
+      }
     },
     {
       "name": "fillAfterStrokeEnabled",
       "type": "boolean",
       "required": false,
-      "default": null,
+      "default": false,
       "allowedValues": null,
       "description": "fillAfterStrokeEnabled (boolean)",
       "uiControl": "toggle",
       "category": "visual",
-      "constraints": null,
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": ""
+      "cssEquivalent": "",
+      "constraints": null
     },
     {
       "name": "hitStrokeWidth",
-      "type": "string",
+      "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
-      "description": "hitStrokeWidth (string)",
-      "uiControl": "text_input",
+      "description": "hitStrokeWidth (number)",
+      "uiControl": "slider",
       "category": "visual",
-      "constraints": null,
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": ""
+      "cssEquivalent": "",
+      "constraints": {
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "strokeScaleEnabled",
       "type": "boolean",
       "required": false,
-      "default": null,
+      "default": false,
       "allowedValues": null,
       "description": "strokeScaleEnabled (boolean)",
       "uiControl": "toggle",
       "category": "visual",
-      "constraints": null,
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": ""
+      "cssEquivalent": "",
+      "constraints": null
     },
     {
       "name": "strokeHitEnabled",
       "type": "boolean",
       "required": false,
-      "default": null,
+      "default": false,
       "allowedValues": null,
       "description": "strokeHitEnabled (boolean)",
       "uiControl": "toggle",
       "category": "visual",
-      "constraints": null,
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": ""
+      "cssEquivalent": "",
+      "constraints": null
     },
     {
       "name": "strokeEnabled",
       "type": "boolean",
       "required": false,
-      "default": null,
+      "default": false,
       "allowedValues": null,
       "description": "strokeEnabled (boolean)",
       "uiControl": "toggle",
       "category": "visual",
-      "constraints": null,
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": ""
+      "cssEquivalent": "",
+      "constraints": null
     },
     {
       "name": "lineJoin",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "lineJoin (string)",
-      "uiControl": "text_input",
+      "description": "lineJoin (any)",
+      "uiControl": "textInput",
       "category": "visual",
-      "constraints": null,
-      "css": "stroke-linejoin",
-      "cat": "visual",
-      "cssEquivalent": "border-line-join / stroke-linejoin"
+      "cssEquivalent": "stroke-linejoin",
+      "constraints": null
     },
     {
       "name": "lineCap",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "lineCap (string)",
-      "uiControl": "text_input",
+      "description": "lineCap (any)",
+      "uiControl": "textInput",
       "category": "visual",
-      "constraints": null,
-      "css": "stroke-linecap",
-      "cat": "visual",
-      "cssEquivalent": "border-line-cap / stroke-linecap"
+      "cssEquivalent": "stroke-linecap",
+      "constraints": null
     },
     {
       "name": "miterLimit",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
       "description": "miterLimit (number)",
       "uiControl": "slider",
-      "category": "behavior",
+      "category": "visual",
+      "cssEquivalent": "stroke-miterlimit",
       "constraints": {
-        "min": 0
-      },
-      "css": null,
-      "cat": "behavior",
-      "cssEquivalent": "stroke-miterlimit"
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "sceneFunc",
-      "type": "function",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "sceneFunc (function)",
-      "uiControl": "code_input",
-      "category": "behavior",
-      "constraints": null,
-      "css": null,
-      "cat": "behavior",
-      "cssEquivalent": ""
+      "description": "sceneFunc (any)",
+      "uiControl": "textInput",
+      "category": "visual",
+      "cssEquivalent": "",
+      "constraints": null
     },
     {
       "name": "hitFunc",
-      "type": "function",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "hitFunc (function)",
-      "uiControl": "code_input",
-      "category": "interaction",
-      "constraints": null,
-      "css": null,
-      "cat": "interaction",
-      "cssEquivalent": ""
+      "description": "hitFunc (any)",
+      "uiControl": "textInput",
+      "category": "visual",
+      "cssEquivalent": "",
+      "constraints": null
     },
     {
       "name": "shadowColor",
@@ -1032,268 +974,166 @@
       "default": null,
       "allowedValues": null,
       "description": "shadowColor (string)",
-      "uiControl": "text_input",
-      "category": "visual",
-      "constraints": null,
-      "css": "box-shadow-color",
-      "cat": "visual",
-      "cssEquivalent": "box-shadow color"
+      "uiControl": "colorPicker",
+      "category": "shadow",
+      "cssEquivalent": "box-shadow-color",
+      "constraints": null
     },
     {
       "name": "shadowBlur",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
       "description": "shadowBlur (number)",
       "uiControl": "slider",
-      "category": "visual",
+      "category": "shadow",
+      "cssEquivalent": "box-shadow-blur",
       "constraints": {
-        "min": 0
-      },
-      "css": "box-shadow-blur-radius",
-      "cat": "visual",
-      "cssEquivalent": "box-shadow blur"
+        "min": 0,
+        "max": 100,
+        "step": 1
+      }
     },
     {
       "name": "shadowOffset",
-      "type": "string",
+      "type": "object",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "shadowOffset (string)",
-      "uiControl": "text_input",
-      "category": "visual",
-      "constraints": null,
-      "css": "box-shadow-offset",
-      "cat": "visual",
-      "cssEquivalent": "box-shadow offset"
+      "description": "shadowOffset (object)",
+      "uiControl": "textInput",
+      "category": "shadow",
+      "cssEquivalent": "",
+      "constraints": null
     },
     {
       "name": "shadowOffsetX",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
       "description": "shadowOffsetX (number)",
       "uiControl": "slider",
-      "category": "visual",
+      "category": "shadow",
+      "cssEquivalent": "box-shadow-offset-x",
       "constraints": {
-        "min": 0
-      },
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": "box-shadow (offset X)"
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "shadowOffsetY",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
       "description": "shadowOffsetY (number)",
       "uiControl": "slider",
-      "category": "visual",
+      "category": "shadow",
+      "cssEquivalent": "box-shadow-offset-y",
       "constraints": {
-        "min": 0
-      },
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": "box-shadow (offset Y)"
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "shadowOpacity",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
       "description": "shadowOpacity (number)",
       "uiControl": "slider",
-      "category": "visual",
+      "category": "shadow",
+      "cssEquivalent": "box-shadow-opacity",
       "constraints": {
-        "min": 0
-      },
-      "css": "box-shadow-opacity",
-      "cat": "visual",
-      "cssEquivalent": "box-shadow (opacity)"
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "shadowEnabled",
       "type": "boolean",
       "required": false,
-      "default": null,
+      "default": false,
       "allowedValues": null,
       "description": "shadowEnabled (boolean)",
       "uiControl": "toggle",
-      "category": "visual",
-      "constraints": null,
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": ""
+      "category": "shadow",
+      "cssEquivalent": "",
+      "constraints": null
     },
     {
       "name": "shadowForStrokeEnabled",
       "type": "boolean",
       "required": false,
-      "default": null,
+      "default": false,
       "allowedValues": null,
       "description": "shadowForStrokeEnabled (boolean)",
       "uiControl": "toggle",
-      "category": "visual",
-      "constraints": null,
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": ""
+      "category": "shadow",
+      "cssEquivalent": "",
+      "constraints": null
     },
     {
       "name": "dash",
-      "type": "array",
+      "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
-      "description": "dash (array)",
-      "uiControl": "text_input",
+      "description": "Dash pattern",
+      "uiControl": "slider",
       "category": "visual",
-      "constraints": null,
-      "css": "stroke-dasharray",
-      "cat": "visual",
-      "cssEquivalent": "border-style: dashed"
+      "cssEquivalent": "stroke-dasharray",
+      "constraints": {
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "dashOffset",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
       "description": "dashOffset (number)",
       "uiControl": "slider",
       "category": "visual",
+      "cssEquivalent": "",
       "constraints": {
-        "min": 0
-      },
-      "css": "stroke-dashoffset",
-      "cat": "visual",
-      "cssEquivalent": "border-style (dash offset)"
+        "min": 0,
+        "max": 10000,
+        "step": 1
+      }
     },
     {
       "name": "dashEnabled",
       "type": "boolean",
       "required": false,
-      "default": null,
+      "default": false,
       "allowedValues": null,
       "description": "dashEnabled (boolean)",
       "uiControl": "toggle",
       "category": "visual",
-      "constraints": null,
-      "css": null,
-      "cat": "visual",
-      "cssEquivalent": ""
+      "cssEquivalent": "",
+      "constraints": null
     },
     {
       "name": "perfectDrawEnabled",
       "type": "boolean",
       "required": false,
-      "default": null,
+      "default": false,
       "allowedValues": null,
       "description": "perfectDrawEnabled (boolean)",
       "uiControl": "toggle",
-      "category": "state",
-      "constraints": null,
-      "css": null,
-      "cat": "state",
-      "cssEquivalent": ""
-    },
-    {
-      "name": "clearBeforeDraw",
-      "type": "boolean",
-      "required": false,
-      "default": null,
-      "allowedValues": null,
-      "description": "clearBeforeDraw (boolean)",
-      "uiControl": "toggle",
-      "category": "behavior",
-      "constraints": null,
-      "css": null,
-      "cat": "behavior",
-      "cssEquivalent": ""
-    },
-    {
-      "name": "clipFunc",
-      "type": "function",
-      "required": false,
-      "default": null,
-      "allowedValues": null,
-      "description": "clipFunc (function)",
-      "uiControl": "code_input",
-      "category": "behavior",
-      "constraints": null,
-      "css": null,
-      "cat": "behavior",
-      "cssEquivalent": ""
-    },
-    {
-      "name": "clipX",
-      "type": "number",
-      "required": false,
-      "default": null,
-      "allowedValues": null,
-      "description": "clipX (number)",
-      "uiControl": "slider",
-      "category": "behavior",
-      "constraints": {
-        "min": 0
-      },
-      "css": null,
-      "cat": "behavior",
-      "cssEquivalent": "clip-path (X start)"
-    },
-    {
-      "name": "clipY",
-      "type": "number",
-      "required": false,
-      "default": null,
-      "allowedValues": null,
-      "description": "clipY (number)",
-      "uiControl": "slider",
-      "category": "behavior",
-      "constraints": {
-        "min": 0
-      },
-      "css": null,
-      "cat": "behavior",
-      "cssEquivalent": "clip-path (Y start)"
-    },
-    {
-      "name": "clipWidth",
-      "type": "number",
-      "required": false,
-      "default": null,
-      "allowedValues": null,
-      "description": "clipWidth (number)",
-      "uiControl": "slider",
-      "category": "content",
-      "constraints": {
-        "min": 0
-      },
-      "css": null,
-      "cat": "content",
-      "cssEquivalent": "clip-path (width)"
-    },
-    {
-      "name": "clipHeight",
-      "type": "number",
-      "required": false,
-      "default": null,
-      "allowedValues": null,
-      "description": "clipHeight (number)",
-      "uiControl": "slider",
-      "category": "behavior",
-      "constraints": {
-        "min": 0
-      },
-      "css": null,
-      "cat": "behavior",
-      "cssEquivalent": "clip-path (height)"
+      "category": "visual",
+      "cssEquivalent": "",
+      "constraints": null
     },
     {
       "name": "data",
@@ -1301,94 +1141,125 @@
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "data (string)",
-      "uiControl": "text_input",
-      "category": "behavior",
-      "constraints": null,
-      "css": null,
-      "cat": "behavior",
-      "cssEquivalent": "clip-path (SVG path)"
+      "description": "Path data",
+      "uiControl": "textInput",
+      "category": "visual",
+      "cssEquivalent": "",
+      "constraints": null
     }
   ],
   "events": [
     {
-      "name": "click",
-      "params": [
-        "MouseEvent"
+      "name": "onClick",
+      "description": "Fires on click",
+      "parameters": [
+        "event"
       ]
     },
     {
-      "name": "dblclick",
-      "params": [
-        "MouseEvent"
+      "name": "onDblClick",
+      "description": "Fires on dblclick",
+      "parameters": [
+        "event"
       ]
     },
     {
-      "name": "mousedown",
-      "params": [
-        "MouseEvent"
+      "name": "onMouseDown",
+      "description": "Fires on mousedown",
+      "parameters": [
+        "event"
       ]
     },
     {
-      "name": "mouseup",
-      "params": [
-        "MouseEvent"
+      "name": "onMouseUp",
+      "description": "Fires on mouseup",
+      "parameters": [
+        "event"
       ]
     },
     {
-      "name": "mouseenter",
-      "params": [
-        "MouseEvent"
+      "name": "onMouseMove",
+      "description": "Fires on mousemove",
+      "parameters": [
+        "event"
       ]
     },
     {
-      "name": "mouseleave",
-      "params": [
-        "MouseEvent"
+      "name": "onMouseEnter",
+      "description": "Fires on mouseenter",
+      "parameters": [
+        "event"
       ]
     },
     {
-      "name": "touchstart",
-      "params": [
-        "TouchEvent"
+      "name": "onMouseLeave",
+      "description": "Fires on mouseleave",
+      "parameters": [
+        "event"
       ]
     },
     {
-      "name": "touchend",
-      "params": [
-        "TouchEvent"
+      "name": "onDragStart",
+      "description": "Fires on dragstart",
+      "parameters": [
+        "event"
       ]
     },
     {
-      "name": "dragstart",
-      "params": [
-        "DragEvent"
+      "name": "onDragMove",
+      "description": "Fires on dragmove",
+      "parameters": [
+        "event"
       ]
     },
     {
-      "name": "dragmove",
-      "params": [
-        "DragEvent"
+      "name": "onDragEnd",
+      "description": "Fires on dragend",
+      "parameters": [
+        "event"
       ]
     },
     {
-      "name": "dragend",
-      "params": [
-        "DragEvent"
+      "name": "onTouchStart",
+      "description": "Fires on touchstart",
+      "parameters": [
+        "event"
       ]
     },
     {
-      "name": "transform",
-      "params": [
-        "Event"
+      "name": "onTouchMove",
+      "description": "Fires on touchmove",
+      "parameters": [
+        "event"
+      ]
+    },
+    {
+      "name": "onTouchEnd",
+      "description": "Fires on touchend",
+      "parameters": [
+        "event"
+      ]
+    },
+    {
+      "name": "onWheel",
+      "description": "Fires on wheel",
+      "parameters": [
+        "event"
+      ]
+    },
+    {
+      "name": "onContextMenu",
+      "description": "Fires on contextmenu",
+      "parameters": [
+        "event"
       ]
     }
   ],
-  "caps": {
-    "freeform": true,
-    "path": true,
-    "corners": false,
-    "blend": true,
-    "grad": true
+  "capabilities": {
+    "supportsFreeformDrawing": true,
+    "supportsPathOperations": true,
+    "supportsAdvancedCorners": false,
+    "supportsBlendModes": true,
+    "supportsGradients": true
   }
 }

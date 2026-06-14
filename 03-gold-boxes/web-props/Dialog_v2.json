@@ -1,26 +1,26 @@
 {
-  "meta": {
-    "name": "Dialog",
+  "metadata": {
+    "elementName": "Dialog",
     "source": "Radix UI",
-    "ver": "1.0.0",
-    "date": "2026-06-14",
-    "type": "web"
+    "version": "1.0.0",
+    "extractedAt": "2026-06-15",
+    "category": "web"
   },
-  "sem": {
+  "semantic": {
     "tag": "div",
-    "container": false,
-    "children": true,
+    "isContainer": true,
+    "acceptsChildren": true,
     "role": "dialog"
   },
   "props": [
     {
       "name": "children",
-      "type": "component",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "Content of the component",
-      "uiControl": "component_picker",
+      "description": "",
+      "uiControl": "textInput",
       "category": "content",
       "constraints": null
     },
@@ -28,9 +28,9 @@
       "name": "open",
       "type": "boolean",
       "required": false,
-      "default": null,
+      "default": false,
       "allowedValues": null,
-      "description": "Whether the component is open/visible",
+      "description": "",
       "uiControl": "toggle",
       "category": "behavior",
       "constraints": null
@@ -39,21 +39,10 @@
       "name": "defaultOpen",
       "type": "boolean",
       "required": false,
-      "default": null,
+      "default": false,
       "allowedValues": null,
-      "description": "Whether initially open",
+      "description": "",
       "uiControl": "toggle",
-      "category": "content",
-      "constraints": null
-    },
-    {
-      "name": "onOpenChange",
-      "type": "string",
-      "required": false,
-      "default": null,
-      "allowedValues": null,
-      "description": "OpenChange (string)",
-      "uiControl": "text_input",
       "category": "behavior",
       "constraints": null
     },
@@ -61,109 +50,78 @@
       "name": "modal",
       "type": "boolean",
       "required": false,
-      "default": null,
+      "default": false,
       "allowedValues": null,
-      "description": "Whether the component is modal",
+      "description": "",
       "uiControl": "toggle",
       "category": "behavior",
       "constraints": null
     },
     {
       "name": "container",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "ctainer (string)",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
       "category": "behavior",
       "constraints": null
     },
     {
       "name": "forceMount",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "Always mount in DOM",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
       "category": "behavior",
       "constraints": null
     },
     {
       "name": "trapFocus",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "trapFocus (string)",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
       "category": "behavior",
       "constraints": null
     },
     {
       "name": "onOpenAutoFocus",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "OpenAutoFocus (string)",
-      "uiControl": "text_input",
-      "category": "behavior",
+      "description": "",
+      "uiControl": "textInput",
+      "category": "events",
       "constraints": null
     },
     {
       "name": "onCloseAutoFocus",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "CloseAutoFocus (string)",
-      "uiControl": "text_input",
-      "category": "behavior",
+      "description": "",
+      "uiControl": "textInput",
+      "category": "events",
       "constraints": null
     }
   ],
-  "events": [
-    {
-      "name": "onOpenChange",
-      "desc": "Open state changes",
-      "params": [
-        "boolean"
-      ]
-    },
-    {
-      "name": "onClick",
-      "desc": "Clicked",
-      "params": [
-        "React.MouseEvent"
-      ]
-    },
-    {
-      "name": "onFocus",
-      "desc": "Focused",
-      "params": [
-        "React.FocusEvent"
-      ]
-    },
-    {
-      "name": "onBlur",
-      "desc": "Blurred",
-      "params": [
-        "React.FocusEvent"
-      ]
-    }
-  ],
-  "access": {
-    "aria": [
-      "aria-label",
+  "events": [],
+  "accessibility": {
+    "ariaAttributes": [
+      "aria-labelledby",
       "aria-describedby",
-      "aria-modal",
-      "aria-hidden"
+      "aria-modal"
     ],
-    "kb": {
-      "Escape": "Close",
-      "Tab": "Cycle focus"
+    "keyboardNavigation": {
+      "Escape": "Close"
     }
   }
 }

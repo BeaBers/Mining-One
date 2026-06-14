@@ -1,26 +1,26 @@
 {
-  "meta": {
-    "name": "Toast",
+  "metadata": {
+    "elementName": "Toast",
     "source": "Radix UI",
-    "ver": "1.0.0",
-    "date": "2026-06-14",
-    "type": "web"
+    "version": "1.0.0",
+    "extractedAt": "2026-06-15",
+    "category": "web"
   },
-  "sem": {
-    "tag": "li",
-    "container": false,
-    "children": true,
-    "role": "toast"
+  "semantic": {
+    "tag": "div",
+    "isContainer": true,
+    "acceptsChildren": true,
+    "role": "status"
   },
   "props": [
     {
       "name": "children",
-      "type": "component",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "Content of the component",
-      "uiControl": "component_picker",
+      "description": "",
+      "uiControl": "textInput",
       "category": "content",
       "constraints": null
     },
@@ -28,10 +28,10 @@
       "name": "label",
       "type": "string",
       "required": false,
-      "default": null,
+      "default": "",
       "allowedValues": null,
-      "description": "label (string)",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
       "category": "content",
       "constraints": null
     },
@@ -39,23 +39,25 @@
       "name": "duration",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
-      "description": "durati (number)",
+      "description": "",
       "uiControl": "slider",
       "category": "behavior",
       "constraints": {
-        "min": 0
+        "min": 0,
+        "max": 10000,
+        "step": 1
       }
     },
     {
       "name": "swipeDirection",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "swipeDirecti (string)",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
       "category": "behavior",
       "constraints": null
     },
@@ -63,55 +65,46 @@
       "name": "swipeThreshold",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
-      "description": "swipeThreshold (number)",
+      "description": "",
       "uiControl": "slider",
       "category": "behavior",
       "constraints": {
-        "min": 0
+        "min": 0,
+        "max": 10000,
+        "step": 1
       }
     },
     {
       "name": "announcerContainer",
-      "type": "string",
+      "type": "enum",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "announcerCtainer (string)",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "select",
       "category": "behavior",
       "constraints": null
     },
     {
       "name": "hotkey",
-      "type": "array",
-      "required": false,
-      "default": null,
-      "allowedValues": null,
-      "description": "hotkey (array)",
-      "uiControl": "text_input",
-      "category": "content",
-      "constraints": null
-    },
-    {
-      "name": "onFocusFromOutsideViewport",
       "type": "string",
-      "required": true,
-      "default": null,
+      "required": false,
+      "default": "",
       "allowedValues": null,
-      "description": "FocusFromOutsideViewport (string)",
-      "uiControl": "text_input",
-      "category": "content",
+      "description": "",
+      "uiControl": "textInput",
+      "category": "behavior",
       "constraints": null
     },
     {
       "name": "open",
       "type": "boolean",
       "required": false,
-      "default": null,
+      "default": false,
       "allowedValues": null,
-      "description": "Whether the component is open/visible",
+      "description": "",
       "uiControl": "toggle",
       "category": "behavior",
       "constraints": null
@@ -120,32 +113,21 @@
       "name": "defaultOpen",
       "type": "boolean",
       "required": false,
-      "default": null,
+      "default": false,
       "allowedValues": null,
-      "description": "Whether initially open",
+      "description": "",
       "uiControl": "toggle",
-      "category": "content",
-      "constraints": null
-    },
-    {
-      "name": "onOpenChange",
-      "type": "string",
-      "required": false,
-      "default": null,
-      "allowedValues": null,
-      "description": "OpenChange (string)",
-      "uiControl": "text_input",
       "category": "behavior",
       "constraints": null
     },
     {
       "name": "forceMount",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "Always mount in DOM",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
       "category": "behavior",
       "constraints": null
     },
@@ -158,128 +140,40 @@
         "foreground",
         "background"
       ],
-      "description": "type (enum)",
+      "description": "",
       "uiControl": "select",
       "category": "behavior",
       "constraints": null
     },
     {
       "name": "onEscapeKeyDown",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "EscapeKeyDown (string)",
-      "uiControl": "text_input",
-      "category": "content",
-      "constraints": null
-    },
-    {
-      "name": "onPause",
-      "type": "string",
-      "required": false,
-      "default": null,
-      "allowedValues": null,
-      "description": "Pause (string)",
-      "uiControl": "text_input",
-      "category": "behavior",
-      "constraints": null
-    },
-    {
-      "name": "onResume",
-      "type": "string",
-      "required": false,
-      "default": null,
-      "allowedValues": null,
-      "description": "Resume (string)",
-      "uiControl": "text_input",
-      "category": "behavior",
-      "constraints": null
-    },
-    {
-      "name": "onSwipeStart",
-      "type": "string",
-      "required": false,
-      "default": null,
-      "allowedValues": null,
-      "description": "SwipeStart (string)",
-      "uiControl": "text_input",
-      "category": "behavior",
-      "constraints": null
-    },
-    {
-      "name": "onSwipeMove",
-      "type": "string",
-      "required": false,
-      "default": null,
-      "allowedValues": null,
-      "description": "SwipeMove (string)",
-      "uiControl": "text_input",
-      "category": "behavior",
-      "constraints": null
-    },
-    {
-      "name": "onSwipeCancel",
-      "type": "string",
-      "required": false,
-      "default": null,
-      "allowedValues": null,
-      "description": "SwipeCancel (string)",
-      "uiControl": "text_input",
-      "category": "behavior",
-      "constraints": null
-    },
-    {
-      "name": "onSwipeEnd",
-      "type": "string",
-      "required": false,
-      "default": null,
-      "allowedValues": null,
-      "description": "SwipeEnd (string)",
-      "uiControl": "text_input",
-      "category": "behavior",
+      "description": "",
+      "uiControl": "textInput",
+      "category": "events",
       "constraints": null
     },
     {
       "name": "altText",
       "type": "string",
       "required": true,
-      "default": null,
+      "default": "",
       "allowedValues": null,
-      "description": "altText (string)",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
       "category": "behavior",
       "constraints": null
     }
   ],
-  "events": [
-    {
-      "name": "onClick",
-      "desc": "Clicked",
-      "params": [
-        "React.MouseEvent"
-      ]
-    },
-    {
-      "name": "onFocus",
-      "desc": "Focused",
-      "params": [
-        "React.FocusEvent"
-      ]
-    },
-    {
-      "name": "onBlur",
-      "desc": "Blurred",
-      "params": [
-        "React.FocusEvent"
-      ]
-    }
-  ],
-  "access": {
-    "aria": [
+  "events": [],
+  "accessibility": {
+    "ariaAttributes": [
       "aria-label",
       "aria-describedby"
     ],
-    "kb": {}
+    "keyboardNavigation": {}
   }
 }

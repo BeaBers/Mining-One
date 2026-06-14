@@ -1,71 +1,59 @@
 {
-  "meta": {
-    "name": "Avatar",
+  "metadata": {
+    "elementName": "Avatar",
     "source": "Radix UI",
-    "ver": "1.0.0",
-    "date": "2026-06-14",
-    "type": "web"
+    "version": "1.0.0",
+    "extractedAt": "2026-06-15",
+    "category": "web"
   },
-  "sem": {
+  "semantic": {
     "tag": "span",
-    "container": false,
-    "children": true,
-    "role": "avatar"
+    "isContainer": true,
+    "acceptsChildren": true,
+    "role": "img"
   },
   "props": [
     {
       "name": "onLoadingStatusChange",
-      "type": "function",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "LoadingStatusChange (function)",
-      "uiControl": "code_input",
-      "category": "behavior",
+      "description": "",
+      "uiControl": "textInput",
+      "category": "events",
       "constraints": null
     },
     {
       "name": "delayMs",
       "type": "number",
       "required": false,
-      "default": null,
+      "default": 0,
       "allowedValues": null,
-      "description": "delayMs (number)",
+      "description": "",
       "uiControl": "slider",
       "category": "behavior",
       "constraints": {
-        "min": 0
+        "min": 0,
+        "max": 10000,
+        "step": 1
       }
     }
   ],
   "events": [
     {
-      "name": "onClick",
-      "desc": "Clicked",
-      "params": [
-        "React.MouseEvent"
-      ]
-    },
-    {
-      "name": "onFocus",
-      "desc": "Focused",
-      "params": [
-        "React.FocusEvent"
-      ]
-    },
-    {
-      "name": "onBlur",
-      "desc": "Blurred",
-      "params": [
-        "React.FocusEvent"
+      "name": "onLoadingStatusChange",
+      "description": "",
+      "parameters": [
+        "status"
       ]
     }
   ],
-  "access": {
-    "aria": [
+  "accessibility": {
+    "ariaAttributes": [
       "aria-label",
       "aria-describedby"
     ],
-    "kb": {}
+    "keyboardNavigation": {}
   }
 }

@@ -1,0 +1,121 @@
+{
+  "metadata": {
+    "elementName": "Menubar",
+    "source": "Radix UI",
+    "version": "1.0.0",
+    "extractedAt": "2026-06-15",
+    "category": "web"
+  },
+  "semantic": {
+    "tag": "div",
+    "isContainer": true,
+    "acceptsChildren": true,
+    "role": "menubar"
+  },
+  "props": [
+    {
+      "name": "value",
+      "type": "string",
+      "required": false,
+      "default": "",
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "textInput",
+      "category": "content",
+      "constraints": null
+    },
+    {
+      "name": "defaultValue",
+      "type": "string",
+      "required": false,
+      "default": "",
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "textInput",
+      "category": "content",
+      "constraints": null
+    },
+    {
+      "name": "onValueChange",
+      "type": "string",
+      "required": false,
+      "default": "",
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "textInput",
+      "category": "events",
+      "constraints": null
+    },
+    {
+      "name": "loop",
+      "type": "any",
+      "required": false,
+      "default": null,
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "textInput",
+      "category": "behavior",
+      "constraints": null
+    },
+    {
+      "name": "dir",
+      "type": "any",
+      "required": false,
+      "default": null,
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "textInput",
+      "category": "behavior",
+      "constraints": null
+    },
+    {
+      "name": "children",
+      "type": "any",
+      "required": false,
+      "default": null,
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "textInput",
+      "category": "content",
+      "constraints": null
+    },
+    {
+      "name": "open",
+      "type": "boolean",
+      "required": false,
+      "default": false,
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "toggle",
+      "category": "behavior",
+      "constraints": null
+    },
+    {
+      "name": "defaultOpen",
+      "type": "boolean",
+      "required": false,
+      "default": false,
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "toggle",
+      "category": "behavior",
+      "constraints": null
+    }
+  ],
+  "events": [
+    {
+      "name": "onValueChange",
+      "description": "",
+      "parameters": [
+        "value"
+      ]
+    }
+  ],
+  "accessibility": {
+    "ariaAttributes": [
+      "aria-label",
+      "aria-describedby"
+    ],
+    "keyboardNavigation": {}
+  }
+}

@@ -1,81 +1,81 @@
 {
-  "meta": {
-    "name": "Radio-Group",
+  "metadata": {
+    "elementName": "RadioGroup",
     "source": "Radix UI",
-    "ver": "1.0.0",
-    "date": "2026-06-14",
-    "type": "web"
+    "version": "1.0.0",
+    "extractedAt": "2026-06-15",
+    "category": "web"
   },
-  "sem": {
+  "semantic": {
     "tag": "div",
-    "container": false,
-    "children": true,
-    "role": "radio-group"
+    "isContainer": true,
+    "acceptsChildren": true,
+    "role": "radiogroup"
   },
   "props": [
     {
       "name": "name",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "name (string)",
-      "uiControl": "text_input",
-      "category": "content",
-      "constraints": null
-    },
-    {
-      "name": "required",
-      "type": "string",
-      "required": false,
-      "default": null,
-      "allowedValues": null,
-      "description": "Whether the field is required",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
       "category": "behavior",
       "constraints": null
     },
     {
-      "name": "disabled",
-      "type": "string",
+      "name": "required",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "Whether the component is disabled",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
+      "category": "state",
+      "constraints": null
+    },
+    {
+      "name": "disabled",
+      "type": "any",
+      "required": false,
+      "default": null,
+      "allowedValues": null,
+      "description": "",
+      "uiControl": "textInput",
       "category": "state",
       "constraints": null
     },
     {
       "name": "dir",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "Text direction: ltr or rtl",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
       "category": "behavior",
       "constraints": null
     },
     {
       "name": "orientation",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "Layout: horizontal or vertical",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
       "category": "behavior",
       "constraints": null
     },
     {
       "name": "loop",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "Whether navigation loops",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
       "category": "behavior",
       "constraints": null
     },
@@ -83,10 +83,10 @@
       "name": "defaultValue",
       "type": "string",
       "required": false,
-      "default": null,
+      "default": "",
       "allowedValues": null,
-      "description": "The initial value",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
       "category": "content",
       "constraints": null
     },
@@ -94,77 +94,42 @@
       "name": "value",
       "type": "string",
       "required": false,
-      "default": null,
+      "default": "",
       "allowedValues": null,
-      "description": "The controlled value",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
       "category": "content",
       "constraints": null
     },
     {
       "name": "onValueChange",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "ValueChange (string)",
-      "uiControl": "text_input",
-      "category": "content",
+      "description": "",
+      "uiControl": "textInput",
+      "category": "events",
       "constraints": null
     },
     {
       "name": "children",
-      "type": "component",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "Content of the component",
-      "uiControl": "component_picker",
+      "description": "",
+      "uiControl": "textInput",
       "category": "content",
       "constraints": null
     }
   ],
-  "events": [
-    {
-      "name": "onValueChange",
-      "desc": "Value changes",
-      "params": [
-        "string|boolean"
-      ]
-    },
-    {
-      "name": "onClick",
-      "desc": "Clicked",
-      "params": [
-        "React.MouseEvent"
-      ]
-    },
-    {
-      "name": "onFocus",
-      "desc": "Focused",
-      "params": [
-        "React.FocusEvent"
-      ]
-    },
-    {
-      "name": "onBlur",
-      "desc": "Blurred",
-      "params": [
-        "React.FocusEvent"
-      ]
-    }
-  ],
-  "access": {
-    "aria": [
+  "events": [],
+  "accessibility": {
+    "ariaAttributes": [
       "aria-label",
-      "aria-describedby",
-      "aria-pressed",
-      "aria-checked",
-      "aria-disabled"
+      "aria-describedby"
     ],
-    "kb": {
-      "Space": "Toggle",
-      "Enter": "Activate"
-    }
+    "keyboardNavigation": {}
   }
 }

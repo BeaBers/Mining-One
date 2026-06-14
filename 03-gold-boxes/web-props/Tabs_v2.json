@@ -1,26 +1,26 @@
 {
-  "meta": {
-    "name": "Tabs",
+  "metadata": {
+    "elementName": "Tabs",
     "source": "Radix UI",
-    "ver": "1.0.0",
-    "date": "2026-06-14",
-    "type": "web"
+    "version": "1.0.0",
+    "extractedAt": "2026-06-15",
+    "category": "web"
   },
-  "sem": {
+  "semantic": {
     "tag": "div",
-    "container": false,
-    "children": true,
-    "role": "tabs"
+    "isContainer": true,
+    "acceptsChildren": true,
+    "role": "tablist"
   },
   "props": [
     {
       "name": "value",
       "type": "string",
       "required": false,
-      "default": null,
+      "default": "",
       "allowedValues": null,
-      "description": "The value for the selected tab, if controlled */",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
       "category": "content",
       "constraints": null
     },
@@ -28,43 +28,43 @@
       "name": "defaultValue",
       "type": "string",
       "required": false,
-      "default": null,
+      "default": "",
       "allowedValues": null,
-      "description": "The value of the tab to select by default, if uncontrolled */",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
       "category": "content",
       "constraints": null
     },
     {
       "name": "onValueChange",
-      "type": "function",
+      "type": "string",
       "required": false,
-      "default": null,
+      "default": "",
       "allowedValues": null,
-      "description": "A function called when a new tab is selected */",
-      "uiControl": "code_input",
-      "category": "content",
+      "description": "",
+      "uiControl": "textInput",
+      "category": "events",
       "constraints": null
     },
     {
       "name": "orientation",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "Layout: horizontal or vertical",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
       "category": "behavior",
       "constraints": null
     },
     {
       "name": "dir",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "Text direction: ltr or rtl",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
       "category": "behavior",
       "constraints": null
     },
@@ -72,35 +72,35 @@
       "name": "activationMode",
       "type": "enum",
       "required": false,
-      "default": "automatic",
+      "default": null,
       "allowedValues": [
         "automatic",
         "manual"
       ],
-      "description": "Whether a tab is activated automatically or manually. */",
+      "description": "",
       "uiControl": "select",
       "category": "behavior",
       "constraints": null
     },
     {
       "name": "loop",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "Whether navigation loops",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
       "category": "behavior",
       "constraints": null
     },
     {
       "name": "forceMount",
-      "type": "string",
+      "type": "any",
       "required": false,
       "default": null,
       "allowedValues": null,
-      "description": "Always mount in DOM",
-      "uiControl": "text_input",
+      "description": "",
+      "uiControl": "textInput",
       "category": "behavior",
       "constraints": null
     }
@@ -108,46 +108,19 @@
   "events": [
     {
       "name": "onValueChange",
-      "desc": "Active tab changes",
-      "params": [
-        "string"
-      ]
-    },
-    {
-      "name": "onClick",
-      "desc": "Clicked",
-      "params": [
-        "React.MouseEvent"
-      ]
-    },
-    {
-      "name": "onFocus",
-      "desc": "Focused",
-      "params": [
-        "React.FocusEvent"
-      ]
-    },
-    {
-      "name": "onBlur",
-      "desc": "Blurred",
-      "params": [
-        "React.FocusEvent"
+      "description": "",
+      "parameters": [
+        "value"
       ]
     }
   ],
-  "access": {
-    "aria": [
-      "aria-label",
-      "aria-describedby",
-      "aria-selected",
-      "aria-tablist",
-      "aria-controls"
+  "accessibility": {
+    "ariaAttributes": [
+      "aria-orientation"
     ],
-    "kb": {
-      "ArrowRight": "Next",
+    "keyboardNavigation": {
       "ArrowLeft": "Previous",
-      "Home": "First",
-      "End": "Last"
+      "ArrowRight": "Next"
     }
   }
 }
